@@ -1,0 +1,15 @@
+{
+  "name": "code-review",
+  "version": "1.0.0",
+  "description": "以设计讨论和可验证证据推动代码审查，比较具体方案及其取舍。",
+  "author": {
+    "name": "jintaofang50-gif"
+  },
+  "repository": "https://github.com/jintaofang50-gif/codex-code-review",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Code Review",
+    "shortDescription": "读懂行为，讨论选择，验证改进。",
+    "category": "Developer Tools"
+  }
+}

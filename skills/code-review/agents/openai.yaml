@@ -1,0 +1,6 @@
+interface:
+  display_name: "代码与设计审查"
+  short_description: "从实际行为发现问题，用设计讨论和针对性验证选择改法"
+  default_prompt: "使用 $code-review 阅读我指定的代码，指出值得讨论的设计决定，解释候选改法及验证方法。"
+policy:
+  allow_implicit_invocation: true
